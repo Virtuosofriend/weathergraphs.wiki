@@ -2,6 +2,13 @@
 
 Welcome to the wiki page. All settings shown below have to be applied to each individual file. I am sorry for this but this is how it was created in the first place. Expect this to change in future versions.
 
+## Weather Display Setup
+
+The following setup page is a must go if you wish the graphs to work properly. Remember to activate the .csv file creation process in your WD.  
+Settings are located in Setup>log Files
+
+![WD Settings](http://www.euacosmos.com/vf/github/weathergraphs/screenshots/wd_settings.jpg)
+
 ## Graphs Setup
 
 Line 42, month selector settings
