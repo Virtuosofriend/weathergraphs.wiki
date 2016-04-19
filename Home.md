@@ -1,7 +1,15 @@
-# Welcome to the weathergraphs wiki!
+# Welcome to the Weather Graphs wiki!
+  
+**_v1.2_**  
+Graphs are updated to version 1.2. This is a major update. You can continue to use the old version (1.0-1.1), which is completely working and you can find it under the master branch, but it will not be updated any more.  
 
-Welcome to the wiki page. All settings shown below have to be applied to each individual file. I am sorry for this but this is how it was created in the first place. Expect this to change in future versions.
+**What's new in 1.2**  
+- Brand new configuration file. The config is now unified, so you don't have to go over each file and edit settings.  
+- One file for all the graphs. All graphs run on the same page using the jQuery magic.  
+- Greek language translation added for the graphs. 
 
+# **Configuration**
+ 
 ## Weather Display Setup
 
 The following setup page is a must go if you wish the graphs to work properly. Remember to activate the .csv file creation process in your WD.  
@@ -10,6 +18,21 @@ Settings are located in Setup>log Files
 ![WD Settings](http://www.euacosmos.com/vf/github/weathergraphs/screenshots/wd_settings.jpg)
 
 ## Graphs Setup
+ The configuration file is in the `js/` folder. There are two javascript files, one in English language and one in Greek. Open them with your favorite text editor, I recommend Notepad++, and edit the settings that are found on _line 25_.  
+
+`var station = 'eCosmos.com/weather';`  
+`var files = "csv/";`  
+`var version = "10";`  
+
+**Be careful with the files folder. Always remember the trailing slash, or nothing will show up!**  
+
+***
+
+
+**ver 1.0**
+_Version 1.0 is obsolete after v1.2. Those instructions are listed here for anyone who is still using that old version of Weather Graphs. The version is still accessible using the master branch on this repository. If you haven't done it already, it is highly recommend to upgrade to v1.2_  
+
+All settings shown below have to be applied to each individual file. I am sorry for this but this is how it was created in the first place. Expect this to change in future versions.
 
 Line 42, month selector settings
 
