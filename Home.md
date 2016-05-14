@@ -1,5 +1,16 @@
 # Welcome to the Weather Graphs wiki!
+![LamiaWeather.com Logo](http://www.lamiaweather.com/images/logo.png)
   
+**_v1.3_**  
+The most updated version of the Graphs, as running on my [website](http://www.lamiaweather.com) 
+
+**What's new in 1.3**  
+- Solar graph added for the stations who measure solar power. The graph utilizes a different log file so make sure that your server has that particular file too.  
+- Bug fixes
+  
+
+***
+
 **_v1.2_**  
 Graphs are updated to version 1.2. This is a major update. You can continue to use the old version (1.0-1.1), which is completely working and you can find it under the master branch, but it will not be updated any more.  
 
@@ -15,16 +26,30 @@ Graphs are updated to version 1.2. This is a major update. You can continue to u
 The following setup page is a must go if you wish the graphs to work properly. Remember to activate the .csv file creation process in your WD.  
 Settings are located in Setup>log Files
 
-![WD Settings](http://www.euacosmos.com/vf/github/weathergraphs/screenshots/wd_settings.jpg)
+![WD Settings](http://www.euacosmos.com/vf/github/weathergraphs/screenshots/wd_settings.jpg)  
+
+**Where are those logs? I can't find them!**  
+The actual files are located in the logfiles folder, inside the wdisplay folder. In a typical WD installation that should be  
+`c:\wdisplay\logfiles\`  
+
+**Those logs are not auto-uploaded on my server. Bumper, I cannot use your script!**  
+Wrong! You can and you will. Those files are not uploaded automatically, that is true, but WD has a builtin feature to upload extra files on your server. Refer to the WD website for more information.  
+Additionally there a couple more solutions out there, like using an FTP client which detects changes in a specific folder and uploads the changed files. I am personally using this old **freeware** version of such a client. [You can download it from my dropbox](https://www.dropbox.com/s/09k4yek7zh4omq0/flsetup.exe?dl=0)
 
 ## Graphs Setup
- The configuration file is in the `js/` folder. There are two javascript files, one in English language and one in Greek. Open them with your favorite text editor, I recommend Notepad++, and edit the settings that are found on _line 25_.  
+ The configuration file are in the `js/` folder. There are two JavaScript files, one in English language and one in Greek. The English version is the `weathergraphs.js` while the Greek one is `weathergraphs-gr.js`. 
+There is no need to use both of them, unless you are running a Greek website.   
+Open them with your favorite text editor, I recommend Notepad++, and edit the settings that are found on _line 25_.  
 
-`var station = 'eCosmos.com/weather';`  
+`var station = 'LamiaWeather.com';`  
 `var files = "csv/";`  
-`var version = "10";`  
+`var version = "10";`   
+`var solar = "1";` 
 
-**Be careful with the files folder. Always remember the trailing slash, or nothing will show up!**  
+1. Replace station with your personal weather station name. This is something that will show up on the graph, so choose wisely. 
+1. Be careful with the files folder. Make sure you have chosen the proper folder and **always** remember the trailing slash, or nothing will show up!  
+1. The version depends on your Weather Display settings, so choose accordingly. If your software creates 10 minutes logs, choose 10, 30 for 30mins logs and etc.  
+1. Solar should be 1 for those of you who have a solar panel installed and 0 for the rest.
 
 ***
 
