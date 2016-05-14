@@ -28,6 +28,13 @@ Settings are located in Setup>log Files
 
 ![WD Settings](http://www.euacosmos.com/vf/github/weathergraphs/screenshots/wd_settings.jpg)  
 
+**What logs do I need for this script to work?**  
+The script is using the xxxxlgcsv.csv* and xxxxxvantagelogcsv.csv* files to plot those graphs. The last one is used only for the solar graph, so you won't need it if your weather station doesn't measure solar power.  
+
+*_xxxx will be replaced by month and year, e.g. 52016lgcsv.csv_  
+
+Depending on the selection you have made on Weather Display (previous screenshot), additional .csv files will be created. So if 10 minutes selection is checked on WD, the additional logfile created will be xxxxlgcsv10.csv. If you choose 30 minutes in WD, then the filename will look like xxxxlgcsv30.csv.
+
 **Where are those logs? I can't find them!**  
 The actual files are located in the logfiles folder, inside the wdisplay folder. In a typical WD installation that should be  
 `c:\wdisplay\logfiles\`  
