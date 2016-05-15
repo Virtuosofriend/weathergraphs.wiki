@@ -44,7 +44,7 @@ Wrong! You can and you will. Those files are not uploaded automatically, that is
 Additionally there a couple more solutions out there, like using an FTP client which detects changes in a specific folder and uploads the changed files. I am personally using this old **freeware** version of such a client. [You can download it from my dropbox](https://www.dropbox.com/s/09k4yek7zh4omq0/flsetup.exe?dl=0)
 
 ## Graphs Setup
- The configuration file are in the `js/` folder. There are two JavaScript files, one in English language and one in Greek. The English version is the `weathergraphs.js` while the Greek one is `weathergraphs-gr.js`. 
+ The configuration files are in the `js/` folder. There are two JavaScript files, one in English language and one in Greek. The English version is the `weathergraphs.js` while the Greek one is `weathergraphs-gr.js`. 
 There is no need to use both of them, unless you are running a Greek website.   
 Open them with your favorite text editor, I recommend Notepad++, and edit the settings that are found on _line 25_.  
 
