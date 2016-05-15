@@ -1,1 +1,1 @@
-_Lamiaweather.com (c)2016._
+_Lamiaweather.com - Remember not to base any life decisions on weather information from this site or anywhere over the Internet._
