@@ -55,7 +55,7 @@ Open them with your favorite text editor, I recommend Notepad++, and edit the se
 
 1. Replace station with your personal weather station name. This is something that will show up on the graph, so choose wisely. 
 1. Be careful with the files folder. Make sure you have chosen the proper folder and **always** remember the trailing slash, or nothing will show up!  
-1. The version depends on your Weather Display settings, so choose accordingly. If your software creates 10 minutes logs, choose 10, 30 for 30mins logs and etc.  
+1. The version depends on your Weather Display settings, so choose accordingly. If your software creates 10 minutes logs, choose 10, 30 for 30mins logs and 60 for 60mins logs.
 1. Solar should be 1 for those of you who have a solar panel installed and 0 for the rest.
 
 ***
