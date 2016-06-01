@@ -1,15 +1,20 @@
 # Welcome to the Weather Graphs wiki!
 ![LamiaWeather.com Logo](http://www.lamiaweather.com/images/logo.png)
-  
+
+ 
+**_v1.4_**  
+The most updated version of the Graphs, as running on my [website](http://www.lamiaweather.com)  
+
+**What's new in 1.4**   
+Details box added below the graphs. It shows max and min values of the chart.  
+Solar graph is properly plotted now.  
+Small bug fixes, like page title properly changes on new chart plot.   
+
+***  
+
 **_v1.3_**  
-The most updated version of the Graphs, as running on my [website](http://www.lamiaweather.com) 
-
-**What's new in 1.3**  
 - Solar graph added for the stations who measure solar power. The graph utilizes a different log file so make sure that your server has that particular file too.  
-- Bug fixes
-  
-
-***
+- Bug fixes  
 
 **_v1.2_**  
 Graphs are updated to version 1.2. This is a major update. You can continue to use the old version (1.0-1.1), which is completely working and you can find it under the master branch, but it will not be updated any more.  
