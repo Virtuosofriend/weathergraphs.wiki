@@ -58,7 +58,7 @@ Open them with your favorite text editor, I recommend Notepad++, and edit the se
 1. Be careful with the files folder. Make sure you have chosen the proper folder and **always** remember the trailing slash, or nothing will show up!  
 1. The version depends on your Weather Display settings, so choose accordingly. If your software creates 10 minutes logs, choose 10, 30 for 30mins logs and 60 for 60mins logs.
 1. Solar should be 1 for those of you who have a solar panel installed and 0 for the rest.  
-1. The details box shows chart's max and min value of Y-axis. If Temperature chart is plotted, that means the month's high and low Temp value. Use 1 to enable the feature globally and 0 to disable it if you don't want it.
+1. The details box shows chart's max and min value of Y-axis. That means that if Temperature chart is plotted, the box will show the month's high and low Temp value. Use 1 to enable the feature globally and 0 to disable it if you don't like it.
 
 ***
 
