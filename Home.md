@@ -2,15 +2,15 @@
 ![LamiaWeather.com Logo](http://www.lamiaweather.com/images/logo.png)
 
  
-**_v1.4_**  
-The most updated version of the Graphs, as running on my [website](http://www.lamiaweather.com)  
-
-**What's new in 1.4**   
+**_v1.5_**  
+The most updated version of the Graphs, as running on my [website](http://www.lamiaweather.com) 
+Refer to the homepage here, to read all the changes
+ 
+*** 
+**_v1.4_**   
 Details box added below the graphs. It shows max and min values of the chart.  
 Solar graph is properly plotted now.  
-Small bug fixes, like page title properly changes on new chart plot.   
-
-***  
+Small bug fixes, like page title properly changes on new chart plot.    
 
 **_v1.3_**  
 - Solar graph added for the stations who measure solar power. The graph utilizes a different log file so make sure that your server has that particular file too.  
@@ -49,62 +49,31 @@ Wrong! You can and you will. Those files are not uploaded automatically, that is
 Additionally there a couple more solutions out there, like using an FTP client which detects changes in a specific folder and uploads the changed files. I am personally using this old **freeware** version of such a client. [You can download it from my dropbox](https://www.dropbox.com/s/09k4yek7zh4omq0/flsetup.exe?dl=0)
 
 ## Graphs Setup
- The configuration files are in the `js/` folder. There are two JavaScript files, one in English language and one in Greek. The English version is the `weathergraphs.js` while the Greek one is `weathergraphs-gr.js`. 
-There is no need to use both of them, unless you are running a Greek website.   
-Open them with your favorite text editor, I recommend Notepad++, and edit the settings that are found on _line 25_.  
+ The configuration files are in the `js/` folder. Open `weathergraphs.js` with your favorite text editor, I recommend Notepad++, and edit the settings that are found on _line 11_.  
 
+`var lang = "en";`
 `var station = 'LamiaWeather.com';`  
 `var files = "csv/";`  
 `var version = "10";`   
 `var solar = "1";`  
 `var detailsbox = "1";` 
 
+1. En for English language or Gr for greek.
 1. Replace station with your personal weather station name. This is something that will show up on the graph, so choose wisely. 
 1. Be careful with the files folder. Make sure you have chosen the proper folder and **always** remember the trailing slash, or nothing will show up!  
 1. The version depends on your Weather Display settings, so choose accordingly. If your software creates 10 minutes logs, choose 10, 30 for 30mins logs and 60 for 60mins logs.
 1. Solar should be 1 for those of you who have a solar panel installed and 0 for the rest.  
-1. The details box shows chart's max and min value of Y-axis. That means that if Temperature chart is plotted, the box will show the month's high and low Temp value. Use 1 to enable the feature globally and 0 to disable it if you don't like it.
+1. The details box shows the statistical analysis for each graph plotted. If you don't want it, change the option to 0.
+
+*Climate data Configuration*
+
+The details box is a new addition to the Graphs but it requires your input in order to work properly. Inside the `js/` folder there is a file named `weathergraphs_clima.js`. You need to edit this one, the same way you did before. The file is well documented with comment lines, so it will be no problem to fill it properly. 
+You have to find out that information on your own. Do not keep my numbers because then you will compare your data to my city's historical data and the analysis will be wrong.
 
 ***
-
-
-**ver 1.0**
-_Version 1.0 is obsolete after v1.2. Those instructions are listed here for anyone who is still using that old version of Weather Graphs. The version is still accessible using the master branch on this repository. If you haven't done it already, it is highly recommend to upgrade to v1.2_  
-
-All settings shown below have to be applied to each individual file. I am sorry for this but this is how it was created in the first place. Expect this to change in future versions.
-
-Line 42, month selector settings
-
-![Settings 2](http://www.euacosmos.com/vf/github/weathergraphs/screenshots/settings_2.png)
-
-`$webdir = 'csv/';`
-
-Remember to change that to the folder where  your csv files are stored. Do not forget the trailing slash!  
-_The month selector script is not mine, all credits go to the original coder._
-
-***
-
-Around line 215, there are the main settings of the script
-
-![Settings 1](http://www.euacosmos.com/vf/github/weathergraphs/screenshots/settings_1.png)
-  
-   
-The station name can be replaced by the title of your personal weather station.  
-`var station = 'eCosmos.com/weather';`  
-
-The next option is the folder where your .csv files are stored. Remember to include the trailing slash or the script will not work at all!  
-`var files = "csv/";`  
-
-Last but not least, the version can take the following options:
-* **10:** stands for the 10 minutes csv files
-* **30:** stands for the 30 minutes csv files
-* **60:** stands for the 60 minutes csv files  
-`var version = "10";`  
-
-Now keep in mind that Weather Display provides two version of files. The default one is the 1minute that cannot be changed and you can choose between 10, 30 or 60 minutes as your custom file. Depending of the version you select on WD, make sure it matches the above setting. The script will auto-grey the rest of the options for your viewers.
 
 ## Some additional info
-Choosing the 1 minute interval will cause some huge load problems for your page. It is highly unrecommended to do that. Of course the option is there but as you can see a nice little message pops up the first time someone selects the 1 minute button.  
+Choosing the 1 minute interval will cause some huge load problems for your page. I advise strongly against that decision but at the end it's all up to you. Of course the option is there but as you can see a nice little message pops up the first time someone selects the 1 minute button.  
 As far as it concerns the wind direction page, the 1 minute option is disabled by default. You can undo that, but trust me that this graph <strong>will crash</strong> if you use that interval.  
   
 The script will be supported in time, but don't be a damn annoyance about it. Remember Rome was not build in a day and we all have our real lives to deal with.
