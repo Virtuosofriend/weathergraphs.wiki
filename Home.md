@@ -3,27 +3,9 @@
 
  
 **_v1.5_**  
-The most updated version of the Graphs, as running on my [website](http://www.lamiaweather.com) 
-Refer to the homepage here, to read all the changes
+The most updated version of the Graphs, as running on my [website](http://www.lamiaweather.com) .  
+Refer to the homepage here, to read all the changes.
  
-*** 
-**_v1.4_**   
-Details box added below the graphs. It shows max and min values of the chart.  
-Solar graph is properly plotted now.  
-Small bug fixes, like page title properly changes on new chart plot.    
-
-**_v1.3_**  
-- Solar graph added for the stations who measure solar power. The graph utilizes a different log file so make sure that your server has that particular file too.  
-- Bug fixes  
-
-**_v1.2_**  
-Graphs are updated to version 1.2. This is a major update. You can continue to use the old version (1.0-1.1), which is completely working and you can find it under the master branch, but it will not be updated any more.  
-
-**What's new in 1.2**  
-- Brand new configuration file. The config is now unified, so you don't have to go over each file and edit settings.  
-- One file for all the graphs. All graphs run on the same page using the jQuery magic.  
-- Greek language translation added for the graphs. 
-
 # **Configuration**
  
 ## Weather Display Setup
@@ -58,14 +40,14 @@ Additionally there a couple more solutions out there, like using an FTP client w
 `var solar = "1";`  
 `var detailsbox = "1";` 
 
-1. En for English language or Gr for greek.
+1. En for English or Gr for Greek language.
 1. Replace station with your personal weather station name. This is something that will show up on the graph, so choose wisely. 
 1. Be careful with the files folder. Make sure you have chosen the proper folder and **always** remember the trailing slash, or nothing will show up!  
 1. The version depends on your Weather Display settings, so choose accordingly. If your software creates 10 minutes logs, choose 10, 30 for 30mins logs and 60 for 60mins logs.
 1. Solar should be 1 for those of you who have a solar panel installed and 0 for the rest.  
 1. The details box shows the statistical analysis for each graph plotted. If you don't want it, change the option to 0.
 
-*Climate data Configuration*
+## Climate data Configuration
 
 The details box is a new addition to the Graphs but it requires your input in order to work properly. Inside the `js/` folder there is a file named `weathergraphs_clima.js`. You need to edit this one, the same way you did before. The file is well documented with comment lines, so it will be no problem to fill it properly. 
 You have to find out that information on your own. Do not keep my numbers because then you will compare your data to my city's historical data and the analysis will be wrong.
@@ -77,3 +59,23 @@ Choosing the 1 minute interval will cause some huge load problems for your page.
 As far as it concerns the wind direction page, the 1 minute option is disabled by default. You can undo that, but trust me that this graph <strong>will crash</strong> if you use that interval.  
   
 The script will be supported in time, but don't be a damn annoyance about it. Remember Rome was not build in a day and we all have our real lives to deal with.
+
+***
+## History
+
+**_v1.4_**   
+Details box added below the graphs. It shows max and min values of the chart.  
+Solar graph is properly plotted now.  
+Small bug fixes, like page title properly changes on new chart plot.    
+
+**_v1.3_**  
+- Solar graph added for the stations who measure solar power. The graph utilizes a different log file so make sure that your server has that particular file too.  
+- Bug fixes  
+
+**_v1.2_**  
+Graphs are updated to version 1.2. This is a major update. You can continue to use the old version (1.0-1.1), which is completely working and you can find it under the master branch, but it will not be updated any more.  
+
+**What's new in 1.2**  
+- Brand new configuration file. The config is now unified, so you don't have to go over each file and edit settings.  
+- One file for all the graphs. All graphs run on the same page using the jQuery magic.  
+- Greek language translation added for the graphs. 
