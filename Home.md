@@ -64,14 +64,16 @@ The script will be supported in time, but don't be a damn annoyance about it. Re
 ## History  
 
 **_v1.5_**  
-Completely changed the details box at the bottom of the graphs. You now can show real statistical analysis depending on your recordings, without use any custom Weather Display testtags. Code cleaned up and removed the extra jQuery loading screen.
-Solar graph is optimized to load faster (removed all the zero values from night time recordings).
-Proper Greek translation including months and tooltips. Bug fixes.  
+- Completely changed the details box at the bottom of the graphs. You now can show real statistical analysis depending on your recordings, without use any custom Weather Display testtags.   
+- Code cleaned up and removed the extra jQuery loading screen.  
+- Solar graph is optimized to load faster (removed all the zero values from night time recordings).  
+- Proper Greek translation including months and tooltips.  
+- Bug fixes.  
 
 **_v1.4_**   
-Details box added below the graphs. It shows max and min values of the chart.  
-Solar graph is properly plotted now.  
-Small bug fixes, like page title properly changes on new chart plot.    
+- Details box added below the graphs. It shows max and min values of the chart.  
+- Solar graph is properly plotted now.  
+- Small bug fixes, like page title properly changes on new chart plot.    
 
 **_v1.3_**  
 - Solar graph added for the stations who measure solar power. The graph utilizes a different log file so make sure that your server has that particular file too.  
