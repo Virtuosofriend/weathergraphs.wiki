@@ -33,7 +33,7 @@ Additionally there a couple more solutions out there, like using an FTP client w
 ## Graphs Setup
  The configuration files are in the `js/` folder. Open `weathergraphs.js` with your favorite text editor, I recommend Notepad++, and edit the settings that are found on _line 11_.  
 
-`var lang = "en";`
+`var lang = "en";`  
 `var station = 'LamiaWeather.com';`  
 `var files = "csv/";`  
 `var version = "10";`   
@@ -61,7 +61,12 @@ As far as it concerns the wind direction page, the 1 minute option is disabled b
 The script will be supported in time, but don't be a damn annoyance about it. Remember Rome was not build in a day and we all have our real lives to deal with.
 
 ***
-## History
+## History  
+
+**_v1.5_**  
+Completely changed the details box at the bottom of the graphs. You now can show real statistical analysis depending on your recordings, without use any custom Weather Display testtags. Code cleaned up and removed the extra jQuery loading screen.
+Solar graph is optimized to load faster (removed all the zero values from night time recordings).
+Proper Greek translation including months and tooltips. Bug fixes.  
 
 **_v1.4_**   
 Details box added below the graphs. It shows max and min values of the chart.  
